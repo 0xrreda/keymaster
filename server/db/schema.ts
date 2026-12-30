@@ -4,7 +4,7 @@ import type { Stats } from "../types";
 
 export const users = sqliteTable("user", {
   id: text("id").primaryKey(),
-  name: text("name").notNull().unique(),
+  name: text("name").notNull(),
   email: text("email").unique(),
   avatarUrl: text("avatar_url"),
   authProvider: text("auth_provider", { enum: ["google", "github"] }).notNull(),
