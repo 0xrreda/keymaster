@@ -112,7 +112,7 @@ const deleteUser = async () => {
             {{ user?.name }}
           </h3>
           <p class="text-sm opacity-75">
-            Joind {{ user?.createdAt?.toString().split(" ")[0] }}
+            Joined {{ user?.createdAt?.toString().split(" ")[0] }}
           </p>
         </div>
       </div>
